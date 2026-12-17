@@ -1,6 +1,6 @@
 # AI-Ready Data Center Infrastructure: Frontier Data Analysis
 
-Code and results for the data stage of the research paper **"AI-Ready Data Center Infrastructure: Reliability, Energy Management, and Advanced Cooling."**
+Code and results for the research paper **"AI-Ready Data Center Infrastructure: Reliability, Energy Management, and Advanced Cooling Evaluated on Frontier Supercomputer Operational Data."**
 
 The paper compares five published studies against five evaluation criteria, with four comparison questions for each criterion (20 in total). This repository turns each of the 20 questions into one measurable question and answers it with one year of real operational data from the **Frontier** exascale supercomputer at Oak Ridge National Laboratory.
 
@@ -31,11 +31,11 @@ All 20 results, with the columns and method used for each, are in [`results/resu
 
 ## Data
 
-The dataset is not included in this repository. Download **Frontier HPC & Facility Data** (Excel, about 19 MB) from figshare:
+The dataset is not included in this repository. Download **Frontier HPC & Facility Data**, Version 4 (Excel, about 19 MB), from figshare:
 
-https://figshare.com/articles/dataset/Dataset_of_Frontier_supercomputer/24391240
+https://doi.org/10.6084/m9.figshare.24391240.v4
 
-It contains 2023 measurements at a 10-minute step: compute, accessory and total power, PUE, coolant supply and return temperatures, coolant flow for three sub-loops, and waste heat.
+The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It contains 2023 measurements at a 10-minute step: compute, accessory and total power, PUE, coolant supply and return temperatures, coolant flow for three sub-loops, and waste heat.
 
 ## How to run
 
@@ -78,10 +78,16 @@ A run takes about half a minute and writes:
 
 ## Citation
 
-Research paper: F. I. BinSaleh, A. K. Sanferi, A. R. Alsharif, A. M. Dhamri, and S. A. Alkadi, "AI-Ready Data Center Infrastructure: Reliability, Energy Management, and Advanced Cooling."
+Research paper: A. R. Alsharif, A. M. Dhamri, S. A. Alkadi, F. I. BinSaleh, A. K. Sanferi, and I. M. Alfadli, "AI-Ready Data Center Infrastructure: Reliability, Energy Management, and Advanced Cooling Evaluated on Frontier Supercomputer Operational Data," submitted to *Sakarya University Journal of Computer and Information Sciences*, 2026.
 
-Dataset: J. Sun, Z. Gao, D. Grant, K. Nawaz, P. Wang, C.-M. Yang, P. Boudreaux, S. Kowalski, and S. Huff, "Energy dataset of Frontier supercomputer for waste heat recovery," *Scientific Data*, vol. 11, Art. no. 1077, 2024. https://doi.org/10.1038/s41597-024-03913-w
+Dataset: D. Grant et al., "Frontier HPC & Facility Data," figshare, Dataset, Version 4, 2024. https://doi.org/10.6084/m9.figshare.24391240.v4
+
+Dataset description: J. Sun, Z. Gao, D. Grant, K. Nawaz, P. Wang, C.-M. Yang, P. Boudreaux, S. Kowalski, and S. Huff, "Energy dataset of Frontier supercomputer for waste heat recovery," *Scientific Data*, vol. 11, Art. no. 1077, 2024. https://doi.org/10.1038/s41597-024-03913-w
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The dataset is owned by its authors and is subject to its own license on figshare.
+The code is released under the [MIT License](LICENSE). The dataset belongs to its authors and is released under CC BY 4.0.
+
+## Tested environment
+
+All results in this repository and in the paper were reproduced with Python 3.13.18, pandas 3.0.5, NumPy 2.5.3, scikit-learn 1.9.1, Matplotlib 3.11.2 and openpyxl 3.1.5.
