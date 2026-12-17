@@ -1,0 +1,17 @@
+# Dataset (download from figshare, see README)
+*.xlsx
+!results/*.xlsx
+
+# Large generated output
+results/cleaned_data.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
