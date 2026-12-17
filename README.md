@@ -31,9 +31,9 @@ All 20 results, with the columns and method used for each, are in [`results/resu
 
 ## Data
 
-The dataset is not included in this repository. Download **Frontier HPC & Facility Data**, Version 4 (Excel, about 19 MB), from figshare:
+The dataset is not included in this repository. Download **Frontier HPC & Facility Data**, Version 2 (Excel, about 19 MB), from figshare:
 
-https://doi.org/10.6084/m9.figshare.24391240.v4
+https://doi.org/10.6084/m9.figshare.24391240.v2
 
 The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It contains 2023 measurements at a 10-minute step: compute, accessory and total power, PUE, coolant supply and return temperatures, coolant flow for three sub-loops, and waste heat.
 
@@ -80,7 +80,7 @@ A run takes about half a minute and writes:
 
 Research paper: A. R. Alsharif, A. M. Dhamri, S. A. Alkadi, F. I. BinSaleh, A. K. Sanferi, and I. M. Alfadli, "AI-Ready Data Center Infrastructure: Reliability, Energy Management, and Advanced Cooling Evaluated on Frontier Supercomputer Operational Data," submitted to *Sakarya University Journal of Computer and Information Sciences*, 2026.
 
-Dataset: D. Grant et al., "Frontier HPC & Facility Data," figshare, Dataset, Version 4, 2024. https://doi.org/10.6084/m9.figshare.24391240.v4
+Dataset: D. Grant, Z. Gao, S. Kowalski, et al., "Frontier HPC & facility data, version 2," figshare dataset, 19 Jul. 2024. https://doi.org/10.6084/m9.figshare.24391240.v2
 
 Dataset description: J. Sun, Z. Gao, D. Grant, K. Nawaz, P. Wang, C.-M. Yang, P. Boudreaux, S. Kowalski, and S. Huff, "Energy dataset of Frontier supercomputer for waste heat recovery," *Scientific Data*, vol. 11, Art. no. 1077, 2024. https://doi.org/10.1038/s41597-024-03913-w
 
